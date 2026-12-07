@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "MORPH-OS: Minimal Ontic Reference, Preserved Homology Operating Stack"
+message: "If you use MORPH-OS or the Extropic Semantic Codec (ESC) in your research, please cite the software and accompanying preprint."
+type: software
+authors:
+  - family-names: "Thomas"
+    given-names: "Robert F."
+    orcid: "https://orcid.org/0009-0006-2901-6294"
+    email: "m3tamix@gmail.com"
+    affiliation: "Independent Researcher, Memetic Media"
+repository-code: "https://github.com/IAmM3ta/MORPH-OS"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Thomas"
+      given-names: "Robert F."
+      orcid: "https://orcid.org/0009-0006-2901-6294"
+  title: "Extropy as a Metric of Cognitive Novelty: Toward a Computational Framework for Signal Recognition and Extropic Semantic Codecs"
+  year: 2026
+  month: 11
+  doi: "10.5281/zenodo.24417496"
+  url: "https://doi.org/10.5281/zenodo.24417496"

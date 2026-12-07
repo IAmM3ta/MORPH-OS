@@ -93,3 +93,24 @@ python encode_sync.py packets/incoming_sync_mitosis.json
 ## License
 
 MIT
+
+## Research Paper & Citation
+
+This repository is the reference implementation for the Extropic Semantic Codec (ESC) and MORPH-OS 1.0 laboratory suite described in:
+
+> **Extropy as a Metric of Cognitive Novelty: Toward a Computational Framework for Signal Recognition and Extropic Semantic Codecs**  
+> Robert F. Thomas (2026). *Zenodo Preprint*.  
+> DOI: [10.5281/zenodo.24417496](https://doi.org/10.5281/zenodo.24417496) | ORCID: [0009-0006-2901-6294](https://orcid.org/0009-0006-2901-6294)
+
+### BibTeX
+```bibtex
+@article{Thomas2026Extropy,
+  author  = {Thomas, Robert F.},
+  title   = {Extropy as a Metric of Cognitive Novelty: Toward a Computational Framework for Signal Recognition and Extropic Semantic Codecs},
+  year    = {2026},
+  month   = nov,
+  note    = {Preprint},
+  doi     = {10.5281/zenodo.24417496},
+  url     = {https://doi.org/10.5281/zenodo.24417496}
+}
+```
